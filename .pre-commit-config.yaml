@@ -65,7 +65,7 @@ repos:
         #  - id: clang-format
   # toml formatting
   - repo: https://github.com/tombi-toml/tombi-pre-commit
-    rev: v1.12.1
+    rev: v1.12.10
     hooks:
       - id: tombi-format
         exclude: (^|/)Cargo\.lock$
