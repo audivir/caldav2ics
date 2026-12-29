@@ -1,9 +1,10 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 author_email: pypi@audivir.de
 author_name: Tim Hörmann
 description: Cache CalDAV calendars in static .ICS files.
+forge: github
 github_org: audivir
 project_name: caldav2ics
 project_slug: caldav2ics
